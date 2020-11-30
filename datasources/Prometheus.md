@@ -8,6 +8,7 @@ auth:
   username: <string>
   password: <string>
   token: <string>
+  insecureSkipTLSVerify: <bool>
 options:
   maxPoints: <int>
   step: <int>
@@ -24,6 +25,7 @@ The `auth` field supports the following options:
 - `username`: Username used for basic authentication.
 - `password`: Password used for basic authentication.
 - `token`: Token for the `Authorization` header.
+- `insecureSkipTLSVerify`: Can be used to skip TLS verification.
 
 ## Options
 
